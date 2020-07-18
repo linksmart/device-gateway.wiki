@@ -1,5 +1,7 @@
 The Device Gateway (DGW) offers simple abstraction of processes and acts as a gateway between the low-level hardware access protocol and a TCP/IP network.
 
+![Device Gateway Teaser](https://github.com/linksmart/device-gateway/wiki/figures/teaser.jpg)
+
 The main goals behind the DGW design are:
 
 -   Pluggable devices support
